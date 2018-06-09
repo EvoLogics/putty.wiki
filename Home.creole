@@ -7,4 +7,4 @@ Features maintained in branches:
 
     By default putty use \r\n EOL. Now it can be changed to \r or \n also.
 
-* [[feature/xyz-modem|https://github.com/EvoLogics/putty/tree/feature/xyz-modem]]: Merge LePutty patch with XYZ-Modem with some fixex 
+* [[feature/xyz-modem|https://github.com/EvoLogics/putty/tree/feature/xyz-modem]]: Merge LePutty patch with XYZ-Modem with some fixes.
