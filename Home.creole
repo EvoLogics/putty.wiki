@@ -2,6 +2,9 @@ Welcome to the putty wiki!
 
 This repository maintain [[EvoLogics|https://evologics.de]] patches against Simon's current PuTTY git://git.tartarus.org/simon/putty.git
 
+Download binaries for windows from [[this link|https://github.com/EvoLogics/putty/releases/tag/evo-0.70]]
+or [[second mirror|https://lab.evologics.de/share/soft/windows/putty/]]
+
 Features maintained in branches:
 * [[feature/raw-eol|https://github.com/EvoLogics/putty/tree/feature/raw-eol]]: Add possibility change End Of Line (EOL) for Raw TCP connection.
 
