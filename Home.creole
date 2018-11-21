@@ -6,5 +6,6 @@ Features maintained in branches:
 * [[feature/raw-eol|https://github.com/EvoLogics/putty/tree/feature/raw-eol]]: Add possibility change End Of Line (EOL) for Raw TCP connection.
 
     By default putty use \r\n EOL. Now it can be changed to \r or \n also.
+    Usefull to work as replacement of nc.exe.
 
 * [[feature/xyz-modem|https://github.com/EvoLogics/putty/tree/feature/xyz-modem]]: Merge LePutty patch with XYZ-Modem with some fixes.
