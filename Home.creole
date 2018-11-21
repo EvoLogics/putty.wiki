@@ -3,12 +3,21 @@ Welcome to the putty wiki!
 This repository maintain [[EvoLogics|https://evologics.de]] patches against Simon's current PuTTY git://git.tartarus.org/simon/putty.git
 
 Download binaries for windows from [[this link|https://github.com/EvoLogics/putty/releases/tag/evo-0.70]]
-or [[second mirror|https://lab.evologics.de/share/soft/windows/putty/]]
+or [[second mirror|https://lab.evologics.de/share/soft/windows/putty/]]. Binary release also contain precompiled
+sz.exe and rz.exe from [[LePutty|https://sourceforge.net/projects/leputty/]].
 
 Features maintained in branches:
-* [[feature/raw-eol|https://github.com/EvoLogics/putty/tree/feature/raw-eol]]: Add possibility change End Of Line (EOL) for Raw TCP connection.
+----
+[[feature/raw-eol|https://github.com/EvoLogics/putty/tree/feature/raw-eol]]: Add possibility change End Of Line (EOL) for Raw TCP connection.
 
-    By default putty use \r\n EOL. Now it can be changed to \r or \n also.
-    Usefull to work as replacement of nc.exe.
+    By default putty use //\r\n// **EOL**. Now it can be changed to //\r// or //\n// also.
+    Usefull to work as replacement of **nc.exe**.
+----
+[[feature/xyz-modem|https://github.com/EvoLogics/putty/tree/feature/xyz-modem]]: Merge LePutty XYZ-Modem patch with some fixes.
 
-* [[feature/xyz-modem|https://github.com/EvoLogics/putty/tree/feature/xyz-modem]]: Merge LePutty patch with XYZ-Modem with some fixes.
+ This feature allow Windows user upload/download files/directories with putty via serial port or ssh connection.
+
+ Also add new features:
+  * Autodetection of Zmodem download. Just type in console `**sz -e file1 file2**`, and downloading must automatically starting.****
+  * Drag-and-drop files for upload
+  * Store/load configuration settings for XYZModem
